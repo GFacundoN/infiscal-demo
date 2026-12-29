@@ -1,0 +1,1 @@
+{ "name": "demo-infisical", "private": true, "scripts": { "start": "node app.js" }, "dependencies": { "@infisical/sdk": "^5.0.0" } }
